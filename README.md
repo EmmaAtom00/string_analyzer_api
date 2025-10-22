@@ -1,4 +1,3 @@
-````markdown
 #  String Analyzer API
 
 A RESTful API that analyzes strings, computes properties, and stores them using Express.js and MongoDB.
@@ -20,8 +19,8 @@ A RESTful API that analyzes strings, computes properties, and stores them using 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/string-analyzer-api.git
-cd string-analyzer-api
+git clone https://github.com/EmmaAtom00/string_analyzer_api.git
+cd string_analyzer_api
 ````
 
 ### 2. Install dependencies
@@ -126,5 +125,5 @@ Query parameters:
 
 ##  Author
 
-* **Full Name:** [Your Name]
-* **Email:** [your.email@example.com](mailto:your.email@example.com)
+* **Full Name:** Emmanuel Olarewaju
+* **Email:** [Emmanuelmark501@gmail.com](mailto:Emmanuelmark501@gmail.com)
